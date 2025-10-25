@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/haziqmajeed/haziqmajeed/main/assets/fullstack.png" alt="Haziq Majeed Banner" width="100%">
+  <img src="https://raw.githubusercontent.com/ziqweb786/ziqweb786/main/assets/fullstack.png" alt="Haziq Majeed Banner" width="100%">
 </p>
 
 <!-- Greeting -->
